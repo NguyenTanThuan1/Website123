@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Client avatar 3">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#F2F2F2"/>
+      <stop offset="100%" stop-color="#D4D4D4"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg3)"/>
+  <!-- Long hair back -->
+  <path d="M104 205 C100 108, 148 68, 200 68 C252 68, 300 108, 296 205 L312 340 L88 340 Z" fill="#2A1F1B"/>
+  <!-- Sweater -->
+  <path d="M68 400 C80 322, 134 286, 200 286 C266 286, 320 322, 332 400 Z" fill="#D99B1E"/>
+  <path d="M164 286 C178 308, 222 308, 236 286" fill="#262626"/>
+  <!-- Neck -->
+  <rect x="176" y="236" width="48" height="58" rx="16" fill="#E2B696"/>
+  <!-- Face -->
+  <path d="M140 156 C140 106, 260 106, 260 156 L258 202 C258 244, 232 268, 200 268 C168 268, 142 244, 142 202 Z" fill="#F1C7A8"/>
+  <!-- Front hair parting -->
+  <path d="M132 180 C134 114, 168 88, 200 92 C232 88, 266 114, 268 180 C252 138, 224 122, 200 128 C176 122, 148 138, 132 180 Z" fill="#1E1512"/>
+  <!-- Brows & Eyes -->
+  <path d="M158 176 Q171 170 184 176" fill="none" stroke="#2D201B" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M216 176 Q229 170 242 176" fill="none" stroke="#2D201B" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="171" cy="190" r="5.5" fill="#1F1815"/>
+  <circle cx="229" cy="190" r="5.5" fill="#1F1815"/>
+  <circle cx="173" cy="188" r="1.8" fill="#FFFFFF"/>
+  <circle cx="231" cy="188" r="1.8" fill="#FFFFFF"/>
+  <!-- Smile -->
+  <path d="M180 228 Q200 244 220 228" fill="none" stroke="#B26152" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

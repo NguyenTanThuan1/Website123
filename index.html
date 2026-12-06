@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyễn Tấn Thuận — Graphic Designer &amp; Web Developer</title>
+  <meta name="description" content="Portfolio cá nhân của Nguyễn Tấn Thuận — Graphic Designer, UI/UX &amp; Web Developer tại TP. Hồ Chí Minh.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Montserrat:wght@600;700;800;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Mobile Drawer Toggle Button -->
+  <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="sidebar">
+    <span class="hamburger-line"></span>
+    <span class="hamburger-line"></span>
+    <span class="hamburger-line"></span>
+  </button>
+
+  <!-- Mobile Sidebar Backdrop -->
+  <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+  <!-- 3-Language Switcher (VI / EN / 中文) -->
+  <div class="lang-switcher" role="group" aria-label="Language switcher">
+    <button type="button" class="lang-btn active" data-lang="vi" aria-pressed="true">VI</button>
+    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+  </div>
+
+  <!-- Persistent Left Sidebar (Fixed on desktop for inner sections, drawer on mobile) -->
+  <aside id="sidebar" class="sidebar" aria-label="Điều hướng chính">
+    <div class="sidebar-photo">
+      <img src="assets/sidebar-portrait.jpg" alt="Chân dung Nguyễn Tấn Thuận" class="sidebar-portrait">
+    </div>
+    <nav class="sidebar-nav" aria-label="Menu mục lục">
+      <div class="sidebar-accent-top" aria-hidden="true">
+        <span class="accent-dot"></span>
+        <span class="accent-line"></span>
+      </div>
+      <ul class="sidebar-menu">
+        <li><a href="#home" class="sidebar-link active" data-section="home" data-i18n="nav.home">HOME</a></li>
+        <li><a href="#about" class="sidebar-link" data-section="about" data-i18n="nav.about">ABOUT ME</a></li>
+        <li><a href="#resume" class="sidebar-link" data-section="resume" data-i18n="nav.experience">EXPERIENCE</a></li>
+        <li><a href="#portfolio" class="sidebar-link" data-section="portfolio" data-i18n="nav.portfolio">PORTFOLIO</a></li>
+        <li><a href="#contact" class="sidebar-link" data-section="contact" data-i18n="nav.contact">CONTACT</a></li>
+      </ul>
+      <div class="sidebar-accent-bottom" aria-hidden="true">
+        <span class="accent-line"></span>
+        <span class="accent-dot"></span>
+      </div>
+    </nav>
+  </aside>
+
+  <!-- Floating Right Vertical Gold Pill Navigation -->
+  <nav class="floating-pill-nav" aria-label="Điều hướng nhanh">
+    <a href="#home" class="pill-link active" data-section="home" title="Trang chủ" aria-label="Trang chủ" data-i18n-aria="pill.home">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <path d="M12 3.172 3 10.72V20a1 1 0 0 0 1 1h5v-6h6v6h5a1 1 0 0 0 1-1v-9.28l-9-7.548Z"/>
+      </svg>
+    </a>
+    <a href="#about" class="pill-link" data-section="about" title="Giới thiệu" aria-label="Giới thiệu" data-i18n-aria="pill.about">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2.25c-4.142 0-7.5 2.13-7.5 4.75V20a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-1c0-2.62-3.358-4.75-7.5-4.75Z"/>
+      </svg>
+    </a>
+    <a href="#resume" class="pill-link" data-section="resume" title="EXPERIENCE" aria-label="EXPERIENCE" data-i18n-aria="pill.experience">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <path d="M9 3a2 2 0 0 0-2 2v1H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3V5a2 2 0 0 0-2-2H9Zm0 3V5h6v1H9Z"/>
+      </svg>
+    </a>
+    <a href="#portfolio" class="pill-link" data-section="portfolio" title="Dự án tiêu biểu" aria-label="Dự án tiêu biểu" data-i18n-aria="pill.portfolio">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <path d="M4 4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h6v2H7.5a1 1 0 1 0 0 2h9a1 1 0 1 0 0-2H14v-2h6a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4Z"/>
+      </svg>
+    </a>
+    <a href="#contact" class="pill-link" data-section="contact" title="Liên hệ" aria-label="Liên hệ" data-i18n-aria="pill.contact">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <path d="M21.426 2.574a1 1 0 0 0-1.024-.242L3.35 8.183a1 1 0 0 0-.093 1.855l6.892 3.164 3.164 6.892a1 1 0 0 0 1.855-.093l5.851-17.052a1 1 0 0 0-.242-1.024l.649.649Z"/>
+      </svg>
+    </a>
+  </nav>
+
+  <main class="main-wrapper">
+    <!-- SECTION 1: HERO SPLIT (#home) -->
+    <section id="home" class="hero-section" data-section="home">
+      <div class="hero-left">
+        <div class="hero-content">
+          <p class="hero-greeting" data-i18n="hero.greeting">HI THERE!</p>
+          <h1 class="hero-title">
+            <span class="hero-im" data-i18n="hero.im">I'M</span>
+            <span class="hero-name" data-i18n="hero.name">NGUYỄN TẤN THUẬN</span>
+          </h1>
+          <div class="hero-badge" data-i18n="hero.badge">GRAPHIC DESIGNER / WEB DEVELOPER</div>
+          <p class="hero-bio" data-i18n-html="hero.bio">
+            Sinh viên năm 2, ngành Công nghệ Thông tin (Lớp 25CT111 - MSSV: 125000770).<br>Đến từ thành phố Biên Hòa - Đồng Nai.
+          </p>
+          <a href="#about" class="hero-cta" data-i18n="hero.cta">TÌM HIỂU THÊM</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="assets/portrait.jpg" alt="Nguyễn Tấn Thuận — Graphic Designer &amp; Web Developer" class="hero-portrait">
+      </div>
+    </section>
+
+    <!-- INNER SECTIONS WITH PERSISTENT LEFT SIDEBAR -->
+    <div class="inner-sections">
+      <!-- SECTION 2: ABOUT ME (#about) -->
+      <section id="about" class="content-section" data-section="about">
+        <div class="section-container">
+          <header class="section-header-box">
+            <h2 class="section-title" data-i18n="about.title">ABOUT ME</h2>
+          </header>
+
+          <div class="about-intro">
+            <h3 class="about-headline" data-i18n-html="about.headline">
+              Tôi là <strong>Nguyễn Tấn Thuận</strong>, Graphic Designer / Web Developer
+            </h3>
+            <p class="about-description" data-i18n="about.description">
+              Hiện đang theo học ngành Công nghệ Thông tin tại Trường Đại học Lạc Hồng. Mình có nền tảng vững chắc về thiết kế giao diện web và cơ sở dữ liệu, mình luôn làm việc với mong muốn tạo ra những sản phẩm tốt và hài lòng, từ đó mang lại nhiều giá trị thực tiễn.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <!-- What I Do! -->
+            <div class="services-box">
+              <h3 class="services-heading" data-i18n="about.servicesTitle">What I Do!</h3>
+              <ul class="services-list">
+                <li class="service-item">
+                  <div class="service-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 38L24 10L36 38"/>
+                      <path d="M16 30H32"/>
+                      <circle cx="24" cy="10" r="3"/>
+                      <path d="M8 38H40"/>
+                    </svg>
+                  </div>
+                  <div class="service-copy">
+                    <h4 class="service-title" data-i18n="about.services.brand.title">PRINT &amp; BRAND DESIGN</h4>
+                    <p class="service-desc" data-i18n="about.services.brand.desc">Xây dựng hệ thống nhận diện thương hiệu, logo, bao bì và ấn phẩm biên tập sắc nét, đồng bộ.</p>
+                  </div>
+                </li>
+                <li class="service-item">
+                  <div class="service-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="6" y="9" width="36" height="24" rx="2"/>
+                      <path d="M6 15H42"/>
+                      <path d="M18 39H30"/>
+                      <path d="M24 33V39"/>
+                      <path d="M14 22H24M14 26H32"/>
+                    </svg>
+                  </div>
+                  <div class="service-copy">
+                    <h4 class="service-title" data-i18n="about.services.web.title">WEB &amp; UI/UX DESIGN</h4>
+                    <p class="service-desc" data-i18n="about.services.web.desc">Thiết kế giao diện website, landing page và sản phẩm số trực quan, tối ưu tỷ lệ chuyển đổi.</p>
+                  </div>
+                </li>
+                <li class="service-item">
+                  <div class="service-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="16 16 8 24 16 32"/>
+                      <polyline points="32 16 40 24 32 32"/>
+                      <line x1="27" y1="12" x2="21" y2="36"/>
+                    </svg>
+                  </div>
+                  <div class="service-copy">
+                    <h4 class="service-title" data-i18n="about.services.frontend.title">FRONTEND</h4>
+                    <p class="service-desc" data-i18n="about.services.frontend.desc">Hiện thực hóa giao diện chuẩn HTML/CSS/JS mượt mà và tối ưu hiệu năng.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- INTEREST (Hobbies & Interests) -->
+          <div class="about-hobbies">
+            <h3 class="hobbies-heading" data-i18n="about.interestTitle">INTEREST</h3>
+            <ul class="hobbies-grid" aria-label="Sở thích cá nhân">
+              <li class="hobby-card">
+                <span class="hobby-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z"/>
+                    <path d="M16 9h2.5a2.5 2.5 0 0 1 0 5H16"/>
+                    <path d="M7 4v2M10 3v3M13 4v2"/>
+                  </svg>
+                </span>
+                <div class="hobby-copy">
+                  <h4 class="hobby-title" data-i18n="about.interests.coffee.title">Coffee and books</h4>
+                  <p class="hobby-desc" data-i18n="about.interests.coffee.desc">Pour-over mỗi sáng cùng sách thiết kế</p>
+                </div>
+              </li>
+              <li class="hobby-card">
+                <span class="hobby-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="13" rx="2"/>
+                    <path d="M9 11l-2-2 2-2M15 7l2 2-2 2M13 7l-2 4"/>
+                    <path d="M8 20h8M12 17v3"/>
+                  </svg>
+                </span>
+                <div class="hobby-copy">
+                  <h4 class="hobby-title" data-i18n="about.interests.ui.title">UI &amp; Interface</h4>
+                  <p class="hobby-desc" data-i18n="about.interests.ui.desc">Khám phá sản phẩm số và micro-interaction</p>
+                </div>
+              </li>
+              <li class="hobby-card">
+                <span class="hobby-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 19l7-7 3 3-7 7-3-3Z"/>
+                    <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5Z"/>
+                    <path d="M2 2l7.586 7.586"/>
+                  </svg>
+                </span>
+                <div class="hobby-copy">
+                  <h4 class="hobby-title" data-i18n="about.interests.sketch.title">Sketch out ideas</h4>
+                  <p class="hobby-desc" data-i18n="about.interests.sketch.desc">Ký họa tay &amp; ghi chép cảm hứng thị giác</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: EXPERIENCE (#resume) -->
+      <section id="resume" class="content-section" data-section="resume">
+        <div class="section-container">
+          <header class="section-header-box">
+            <h2 class="section-title" data-i18n="experience.title">EXPERIENCE</h2>
+          </header>
+
+          <div class="resume-group">
+            <div class="resume-grid">
+              <article class="resume-card">
+                <h4 class="resume-item-title" data-i18n="experience.items.graphic.title">Graphic Designer</h4>
+                <p class="resume-item-desc" data-i18n="experience.items.graphic.desc">Thiết kế bộ nhận diện thương hiệu, catalogue, ấn phẩm sự kiện và hình ảnh truyền thông cho hơn 40 doanh nghiệp SME.</p>
+              </article>
+              <article class="resume-card">
+                <h4 class="resume-item-title" data-i18n="experience.items.uiux.title">UI/UX &amp; Frontend Developer</h4>
+                <p class="resume-item-desc" data-i18n="experience.items.uiux.desc">Trực tiếp thiết kế giao diện Figma và lập trình frontend cho các nền tảng thương mại điện tử và SaaS Dashboard.</p>
+              </article>
+              <article class="resume-card">
+                <h4 class="resume-item-title" data-i18n="experience.items.lead.title">Senior Creative &amp; Web Lead</h4>
+                <p class="resume-item-desc" data-i18n="experience.items.lead.desc">Tư vấn chiến lược hình ảnh, trực tiếp triển khai sản phẩm thiết kế và website trọn gói cho khách hàng trong và ngoài nước.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: PORTFOLIO (#portfolio) -->
+      <section id="portfolio" class="content-section" data-section="portfolio">
+        <div class="section-container">
+          <header class="section-header-box">
+            <h2 class="section-title" data-i18n="portfolio.title">PORTFOLIO</h2>
+          </header>
+
+          <div class="portfolio-filters" role="tablist" aria-label="Lọc dự án theo danh mục">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="portfolio.filters.all" role="tab" aria-selected="true">ALL</button>
+            <button type="button" class="filter-btn" data-filter="graphic" data-i18n="portfolio.filters.graphic" role="tab" aria-selected="false">GRAPHIC DESIGN</button>
+            <button type="button" class="filter-btn" data-filter="web" data-i18n="portfolio.filters.web" role="tab" aria-selected="false">WEB DESIGN</button>
+          </div>
+
+          <div id="portfolio-grid" class="portfolio-grid">
+            <article class="portfolio-card"
+                     tabindex="0"
+                     data-project-id="vocab-system"
+                     data-category="graphic"
+                     data-title="Hệ thống hỗ trợ cho những trang web cần vốn từ vựng nhanh"
+                     data-category-label="GRAPHIC DESIGN"
+                     data-client="Dự án nhóm"
+                     data-year="2026"
+                     data-img="assets/work-1.svg"
+                     data-description="Nhiều trang web cần có một vốn từ khởi đầu khi bắt đầu khởi động để hút khách nên cần tìm hiểu mất thời gian (DỰ ÁN ĐANG PHÁT TRIỂN).">
+              <div class="portfolio-thumb">
+                <img src="assets/work-1.svg" alt="Hệ thống hỗ trợ cho những trang web cần vốn từ vựng nhanh" loading="lazy">
+                <div class="portfolio-overlay">
+                  <span class="overlay-cat" data-i18n="portfolio.projects.vocab.category">GRAPHIC DESIGN</span>
+                  <h3 class="overlay-title" data-i18n="portfolio.projects.vocab.title">Hệ thống hỗ trợ cho những trang web cần vốn từ vựng nhanh</h3>
+                </div>
+              </div>
+            </article>
+
+            <article class="portfolio-card"
+                     tabindex="0"
+                     data-project-id="task-split-web"
+                     data-category="web"
+                     data-title="Trang Web hỗ trợ phân chia việc"
+                     data-category-label="WEB DESIGN"
+                     data-client="Dự án riêng"
+                     data-year="2026"
+                     data-img="assets/work-3.jpg"
+                     data-description="Thiết kế UI/UX theo style Công nghệ chú trọng trải nghiệm cuộn trang mượt mà và trưng bày dự án toàn màn hình.">
+              <div class="portfolio-thumb">
+                <img src="assets/work-3.jpg" alt="Trang Web hỗ trợ phân chia việc" loading="lazy">
+                <div class="portfolio-overlay">
+                  <span class="overlay-cat" data-i18n="portfolio.projects.taskSplit.category">WEB DESIGN</span>
+                  <h3 class="overlay-title" data-i18n="portfolio.projects.taskSplit.title">Trang Web hỗ trợ phân chia việc</h3>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: CONTACT (#contact) -->
+      <section id="contact" class="content-section contact-section" data-section="contact">
+        <div class="section-container">
+          <header class="section-header-box">
+            <h2 class="section-title" data-i18n="contact.title">CONTACT</h2>
+          </header>
+
+          <div class="contact-intro">
+            <h3 class="contact-headline" data-i18n-html="contact.headline">Feel <strong>free</strong> to contact me!</h3>
+            <p class="contact-subtext" data-i18n="contact.subtext">Bạn đang ấp ủ một dự án thiết kế nhận diện thương hiệu, website mới hay hợp tác sáng tạo? Hãy liên hệ với tôi qua các kênh bên dưới hoặc gửi lời nhắn trực tiếp.</p>
+          </div>
+
+          <div class="contact-layout">
+            <div class="contact-info-col">
+              <div class="contact-info-block">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="6" y="8" width="36" height="24" rx="2"/>
+                    <path d="M16 40H32"/>
+                    <path d="M24 32V40"/>
+                    <path d="M18 32L17 40M30 32L31 40"/>
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <p class="contact-label" data-i18n="contact.emailLabel">Website &amp; Email</p>
+                  <a href="mailto:nguyentanthuan224@gmail.com" class="contact-value">nguyentanthuan224@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-info-block">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 9.5C15.8 8.2 17.9 8.2 19.2 9.5L22.5 12.8C23.7 14 23.8 15.9 22.7 17.2L20.4 19.8C21.8 22.7 24.3 25.2 27.2 26.6L29.8 24.3C31.1 23.2 33 23.3 34.2 24.5L37.5 27.8C38.8 29.1 38.8 31.2 37.5 32.5L35.4 34.6C32.9 37.1 28.9 37.6 25.5 35.8C19.2 32.5 14.5 27.8 11.2 21.5C9.4 18.1 9.9 14.1 12.4 11.6L14.5 9.5Z"/>
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <p class="contact-label" data-i18n="contact.phoneLabel">Điện thoại &amp; Zalo</p>
+                  <a href="tel:+84372010601" class="contact-value">+84 372 010 601</a>
+                  <span class="contact-value" data-i18n="contact.location">TP. Biên Hòa, Việt Nam</span>
+                </div>
+              </div>
+            </div>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contact-name" class="form-label" data-i18n="contact.form.nameLabel">Họ và tên</label>
+                  <input type="text" id="contact-name" name="name" class="form-input" placeholder="Nhập họ tên của bạn" data-i18n-placeholder="contact.form.namePlaceholder" required>
+                </div>
+                <div class="form-field">
+                  <label for="contact-email" class="form-label" data-i18n="contact.form.emailLabel">Email</label>
+                  <input type="email" id="contact-email" name="email" class="form-input" placeholder="email@congty.vn" data-i18n-placeholder="contact.form.emailPlaceholder" required>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="contact-message" class="form-label" data-i18n="contact.form.messageLabel">Nội dung trao đổi</label>
+                <textarea id="contact-message" name="message" class="form-input form-textarea" rows="3" placeholder="Mô tả ngắn gọn nhu cầu dự án của bạn..." data-i18n-placeholder="contact.form.messagePlaceholder" required></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="form-submit-btn" data-i18n="contact.form.submit">GỬI TIN NHẮN</button>
+              </div>
+              <div id="form-toast" class="form-toast" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+
+          <footer class="site-footer">
+            <p class="footer-note" data-i18n="contact.footerNote">THANKS FOR PATIENCE!</p>
+          </footer>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- PORTFOLIO LIGHTBOX MODAL -->
+  <div id="portfolio-modal" class="portfolio-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Đóng xem trước" data-i18n-aria="modal.close">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <button type="button" id="modal-prev" class="modal-nav modal-prev" aria-label="Dự án trước" data-i18n-aria="modal.prev">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+      </button>
+      <button type="button" id="modal-next" class="modal-nav modal-next" aria-label="Dự án tiếp theo" data-i18n-aria="modal.next">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 18l6-6-6-6"/>
+        </svg>
+      </button>
+      <div class="modal-content">
+        <div class="modal-media">
+          <img id="modal-img" src="" alt="">
+        </div>
+        <div class="modal-info">
+          <span id="modal-category" class="modal-category"></span>
+          <h3 id="modal-title" class="modal-title"></h3>
+          <div class="modal-meta">
+            <span><span data-i18n="modal.clientLabel">Khách hàng:</span> <strong id="modal-client"></strong></span>
+            <span><span data-i18n="modal.yearLabel">Năm:</span> <strong id="modal-year"></strong></span>
+          </div>
+          <p id="modal-description" class="modal-description"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

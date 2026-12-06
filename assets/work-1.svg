@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Brand Identity and Editorial Stationery Mockup">
+  <defs>
+    <linearGradient id="bgW1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F2F2"/>
+      <stop offset="100%" stop-color="#DCDCDC"/>
+    </linearGradient>
+    <linearGradient id="goldFoil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8C846"/>
+      <stop offset="50%" stop-color="#F5B427"/>
+      <stop offset="100%" stop-color="#D49212"/>
+    </linearGradient>
+    <filter id="cardShadow1" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+    <filter id="cardShadowSm" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Studio Surface -->
+  <rect width="800" height="600" fill="url(#bgW1)"/>
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#C8C8C8" stroke-width="1" stroke-dasharray="6 6" opacity="0.55">
+    <line x1="120" y1="0" x2="120" y2="600"/>
+    <line x1="680" y1="0" x2="680" y2="600"/>
+    <line x1="0" y1="90" x2="800" y2="90"/>
+    <line x1="0" y1="510" x2="800" y2="510"/>
+  </g>
+
+  <!-- Editorial Brand Book Spread (Left / Back) -->
+  <g transform="translate(86, 86) rotate(-4)" filter="url(#cardShadow1)">
+    <rect x="0" y="0" width="430" height="310" rx="6" fill="#FFFFFF"/>
+    <rect x="214" y="0" width="2" height="310" fill="#E5E5E5"/>
+    <!-- Left Page: Dark Charcoal Cover -->
+    <rect x="0" y="0" width="214" height="310" rx="6" fill="#141414"/>
+    <rect x="206" y="0" width="8" height="310" fill="#141414"/>
+    <circle cx="107" cy="118" r="46" fill="none" stroke="url(#goldFoil)" stroke-width="3"/>
+    <path d="M84 102 H130 M107 102 V146" stroke="url(#goldFoil)" stroke-width="6" stroke-linecap="square"/>
+    <text x="107" y="196" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="4">AURELIA</text>
+    <text x="107" y="216" text-anchor="middle" fill="#F5B427" font-family="Inter, Arial, sans-serif" font-size="9" letter-spacing="2.5">BRAND GUIDELINES</text>
+    <line x1="62" y1="252" x2="152" y2="252" stroke="#333333" stroke-width="1.5"/>
+    <text x="107" y="272" text-anchor="middle" fill="#888888" font-family="Inter, Arial, sans-serif" font-size="8" letter-spacing="2">VOL. 01 — 2025</text>
+
+    <!-- Right Page: Color & Typography Spec -->
+    <text x="242" y="42" fill="#111111" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="13" letter-spacing="1.5">01 / IDENTITY</text>
+    <rect x="242" y="52" width="38" height="3" fill="#F5B427"/>
+    <rect x="242" y="72" width="144" height="6" rx="2" fill="#E6E6E6"/>
+    <rect x="242" y="85" width="122" height="6" rx="2" fill="#EAEAEA"/>
+    <rect x="242" y="98" width="134" height="6" rx="2" fill="#EAEAEA"/>
+
+    <!-- Color Swatches -->
+    <rect x="242" y="128" width="42" height="54" rx="4" fill="#F5B427"/>
+    <rect x="292" y="128" width="42" height="54" rx="4" fill="#141414"/>
+    <rect x="342" y="128" width="42" height="54" rx="4" fill="#EAEAEA" stroke="#CCCCCC"/>
+    <text x="242" y="196" fill="#444444" font-family="Inter, Arial, sans-serif" font-size="7.5" font-weight="600">#F5B427</text>
+    <text x="292" y="196" fill="#444444" font-family="Inter, Arial, sans-serif" font-size="7.5" font-weight="600">#141414</text>
+    <text x="342" y="196" fill="#444444" font-family="Inter, Arial, sans-serif" font-size="7.5" font-weight="600">#EAEAEA</text>
+
+    <!-- Typography Preview -->
+    <text x="242" y="246" fill="#111111" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="34">Aa</text>
+    <text x="304" y="232" fill="#111111" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="10">MONTSERRAT</text>
+    <text x="304" y="248" fill="#666666" font-family="Inter, Arial, sans-serif" font-size="8">Bold / Regular / Light</text>
+    <rect x="242" y="266" width="144" height="20" rx="3" fill="#F7F7F7" stroke="#E0E0E0"/>
+    <circle cx="256" cy="276" r="4" fill="#F5B427"/>
+    <rect x="268" y="273" width="84" height="6" rx="2" fill="#CCCCCC"/>
+  </g>
+
+  <!-- Gold & Black Business Cards (Foreground Right) -->
+  <g transform="translate(425, 290) rotate(8)" filter="url(#cardShadow1)">
+    <!-- Back Gold Card -->
+    <rect x="26" y="-42" width="248" height="148" rx="8" fill="url(#goldFoil)"/>
+    <circle cx="150" cy="32" r="24" fill="none" stroke="#141414" stroke-width="2.5"/>
+    <path d="M138 24 H162 M150 24 V46" stroke="#141414" stroke-width="3.5"/>
+    <text x="150" y="76" text-anchor="middle" fill="#141414" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="11" letter-spacing="3">AURELIA STUDIO</text>
+  </g>
+
+  <g transform="translate(360, 344) rotate(-5)" filter="url(#cardShadowSm)">
+    <!-- Front Matte Black Card -->
+    <rect x="0" y="0" width="260" height="154" rx="8" fill="#161616"/>
+    <rect x="0" y="0" width="8" height="154" rx="2" fill="#F5B427"/>
+    <text x="28" y="42" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="1.5">NGUYỄN TẤN THUẬN</text>
+    <text x="28" y="60" fill="#F5B427" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="9" letter-spacing="2">CREATIVE DIRECTOR</text>
+    <line x1="28" y1="86" x2="232" y2="86" stroke="#2D2D2D" stroke-width="1"/>
+    <text x="28" y="108" fill="#AAAAAA" font-family="Inter, Arial, sans-serif" font-size="9">+84 908 123 456</text>
+    <text x="28" y="124" fill="#AAAAAA" font-family="Inter, Arial, sans-serif" font-size="9">hello@tanthuan.design</text>
+    <circle cx="218" cy="116" r="14" fill="none" stroke="#F5B427" stroke-width="2"/>
+    <circle cx="218" cy="116" r="4" fill="#F5B427"/>
+  </g>
+
+  <!-- Wax / Embossed Seal Accent -->
+  <g transform="translate(150, 468)" filter="url(#cardShadowSm)">
+    <circle cx="0" cy="0" r="34" fill="#F5B427"/>
+    <circle cx="0" cy="0" r="26" fill="none" stroke="#141414" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <text x="0" y="6" text-anchor="middle" fill="#141414" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="18">T</text>
+  </g>
+</svg>

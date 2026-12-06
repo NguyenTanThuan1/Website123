@@ -1,0 +1,18 @@
+{
+  "portrait": "assets/portrait.jpg",
+  "sidebar_portrait": "assets/sidebar-portrait.jpg",
+  "works": [
+    "assets/work-1.svg",
+    "assets/work-2.svg",
+    "assets/work-3.jpg",
+    "assets/work-4.svg",
+    "assets/work-5.svg",
+    "assets/work-6.svg"
+  ],
+  "avatars": [
+    "assets/avatar-1.svg",
+    "assets/avatar-2.svg",
+    "assets/avatar-3.svg",
+    "assets/avatar-4.svg"
+  ]
+}

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Responsive Editorial Agency Web Design Showcase">
+  <defs>
+    <linearGradient id="bgW4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1E1E"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </linearGradient>
+    <filter id="webShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgW4)"/>
+  <!-- Subtle gold corner accent -->
+  <polygon points="0,0 240,0 0,240" fill="#F5B427" opacity="0.14"/>
+
+  <!-- Desktop Landing Page Showcase -->
+  <g transform="translate(64, 62)" filter="url(#webShadow)">
+    <rect x="0" y="0" width="560" height="390" rx="12" fill="#FFFFFF"/>
+    <!-- Navbar -->
+    <rect x="0" y="0" width="560" height="44" rx="12" fill="#F7F7F7"/>
+    <rect x="0" y="30" width="560" height="14" fill="#F7F7F7"/>
+    <text x="26" y="27" fill="#111111" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="12" letter-spacing="1.5">MAISON.VN</text>
+    <rect x="240" y="18" width="38" height="6" rx="3" fill="#999999"/>
+    <rect x="292" y="18" width="38" height="6" rx="3" fill="#999999"/>
+    <rect x="344" y="18" width="38" height="6" rx="3" fill="#999999"/>
+    <rect x="466" y="11" width="72" height="22" rx="11" fill="#F5B427"/>
+    <text x="502" y="25" text-anchor="middle" fill="#111111" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="8">EXPLORE</text>
+
+    <!-- Hero Split inside Browser -->
+    <text x="34" y="102" fill="#F5B427" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="9" letter-spacing="2">ARCHITECTURE &amp; LIVING</text>
+    <text x="34" y="132" fill="#111111" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="26">Modern Spaces</text>
+    <text x="34" y="162" fill="#111111" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="26">Crafted Pure.</text>
+    <rect x="34" y="180" width="188" height="7" rx="3" fill="#DCDCDC"/>
+    <rect x="34" y="194" width="152" height="7" rx="3" fill="#E5E5E5"/>
+    <rect x="34" y="216" width="106" height="28" rx="14" fill="#111111"/>
+    <text x="87" y="233" text-anchor="middle" fill="#F5B427" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="8.5">VIEW PROJECTS</text>
+
+    <!-- Hero Right Architectural Image Block -->
+    <rect x="284" y="64" width="246" height="184" rx="8" fill="#E6E6E6"/>
+    <polygon points="326,248 408,118 492,248" fill="#1A1A1A"/>
+    <circle cx="468" cy="112" r="24" fill="#F5B427"/>
+    <rect x="310" y="216" width="194" height="32" fill="#141414" opacity="0.88"/>
+
+    <!-- 3 Feature Cards Row -->
+    <rect x="34" y="274" width="154" height="94" rx="8" fill="#141414"/>
+    <text x="50" y="302" fill="#F5B427" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="18">01</text>
+    <rect x="50" y="318" width="96" height="7" rx="3" fill="#FFFFFF"/>
+    <rect x="50" y="334" width="114" height="6" rx="3" fill="#666666"/>
+
+    <rect x="204" y="274" width="154" height="94" rx="8" fill="#F5F5F5" stroke="#E2E2E2"/>
+    <text x="220" y="302" fill="#111111" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="18">02</text>
+    <rect x="220" y="318" width="96" height="7" rx="3" fill="#222222"/>
+    <rect x="220" y="334" width="114" height="6" rx="3" fill="#999999"/>
+
+    <rect x="374" y="274" width="156" height="94" rx="8" fill="#F5B427"/>
+    <text x="390" y="302" fill="#111111" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="18">03</text>
+    <rect x="390" y="318" width="96" height="7" rx="3" fill="#111111"/>
+    <rect x="390" y="334" width="114" height="6" rx="3" fill="#8C6308"/>
+  </g>
+
+  <!-- Tablet / Mobile Overlay Card -->
+  <g transform="translate(500, 272)" filter="url(#webShadow)">
+    <rect x="0" y="0" width="236" height="270" rx="18" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+    <rect x="16" y="18" width="204" height="106" rx="8" fill="#161616"/>
+    <circle cx="118" cy="70" r="28" fill="#F5B427"/>
+    <text x="16" y="150" fill="#111111" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="14">Responsive Grid</text>
+    <rect x="16" y="164" width="180" height="7" rx="3" fill="#D4D4D4"/>
+    <rect x="16" y="178" width="146" height="7" rx="3" fill="#E4E4E4"/>
+    <rect x="16" y="204" width="94" height="44" rx="6" fill="#F5F5F5"/>
+    <rect x="122" y="204" width="94" height="44" rx="6" fill="#F5B427"/>
+  </g>
+</svg>

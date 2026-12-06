@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Client avatar 2">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#E4E7EB"/>
+      <stop offset="100%" stop-color="#BAC2CC"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg2)"/>
+  <!-- Jacket & Shirt -->
+  <path d="M56 400 C68 314, 124 278, 200 278 C276 278, 332 314, 344 400 Z" fill="#232933"/>
+  <path d="M168 278 L200 358 L232 278 Z" fill="#F4F4F4"/>
+  <path d="M192 296 L208 296 L204 358 L196 358 Z" fill="#F5B427"/>
+  <!-- Neck -->
+  <rect x="174" y="236" width="52" height="54" rx="16" fill="#D5A684"/>
+  <!-- Ears -->
+  <ellipse cx="136" cy="194" rx="10" ry="18" fill="#D2A280"/>
+  <ellipse cx="264" cy="194" rx="10" ry="18" fill="#D2A280"/>
+  <!-- Face -->
+  <path d="M140 150 C140 100, 260 100, 260 150 L258 202 C258 244, 232 270, 200 270 C168 270, 142 244, 142 202 Z" fill="#E3B594"/>
+  <!-- Hair -->
+  <path d="M134 176 C128 118, 156 76, 204 76 C250 76, 272 114, 266 174 C256 140, 236 122, 198 122 C164 122, 144 140, 134 176 Z" fill="#1E2024"/>
+  <!-- Brows & Eyes -->
+  <path d="M156 172 L184 170" fill="none" stroke="#1E2024" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M216 170 L244 172" fill="none" stroke="#1E2024" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="171" cy="187" r="5.5" fill="#181A1E"/>
+  <circle cx="229" cy="187" r="5.5" fill="#181A1E"/>
+  <circle cx="173" cy="185" r="1.8" fill="#FFFFFF"/>
+  <circle cx="231" cy="185" r="1.8" fill="#FFFFFF"/>
+  <!-- Nose & Smile -->
+  <path d="M200 184 L202 208 L194 212" fill="none" stroke="#B78566" stroke-width="3" stroke-linecap="round"/>
+  <path d="M180 232 Q200 242 220 232" fill="none" stroke="#8C5343" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
